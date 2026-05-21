@@ -1,6 +1,5 @@
 ## Instalación
 Clonar el repositorio:
-
 git clone URL
 
 ## Uso
